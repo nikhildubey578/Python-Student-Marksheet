@@ -14,13 +14,13 @@ print("\n---------Student marksheet-------------")
 
 
 # using F-string
-'''
+
 print(f" student name :{name}")
 print(f"Python marks :{Python}")
 print(f"Java marks :{Java}")
 print(f"DBMS marks :{Dbms}")
 print(f"Total marks :{Total}")
 print(f"percentage:{percentage}")
-'''
+
 #from Escape Sequences
 print(f"student name :{name}\n Python marks:{Python}\n Java marks:{Java}\n DBMS marks:{Dbms}\n Total marks :{Total}\n percentage:{percentage}")
